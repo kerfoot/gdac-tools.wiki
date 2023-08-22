@@ -1,0 +1,20 @@
+gdac-tools is a python toolbox for searching the U.S. IOOS Glider Data Assembly Center's (DAC) ERDDAP server for data sets submitted to the DAC by an international group of glider operators and data providers. The toolbox is built on top of the [erddapy package](https://ioos.github.io/erddapy/) and aims to simplify searches for data sets of interest. The GdacClient class provides the ability to search by geographic bounding box, time range, free text and variable names. Results of the searches contain detailed information (i.e.: last update time, number of profiles, duration, etc.) for each returned data set.  
+
+Data sets returned from the search can then be used to search for the resulting profiles that are released to the [Global Telecommunication System](https://public.wmo.int/en/programmes/global-telecommunication-system), making the observations available for assimilation into ocean forecast models. These searches are performed via the [OsmcClient class](), which is included with this package. These searches are performed on the [Observing System Monitoring Center's ERDDAP server](https://osmc.noaa.gov/erddap/info/index.html), which provides a public store of all GTS observations.
+
+This wiki provides detailed documentation on the toolbox contents and usage as well as a variety of additional functions that can be used to visualize the search results.
+
+# Contents
++ [Installation](#installation)
++ [GdacClient Class]()
++ [Cookbook]()
+
+# Installation
+
+Conda:
+
+    > git clone https://github.com/kerfoot/gdac-tools.git
+    > cd ./gdutils
+    > conda env create -f environment.yml
+
+Since this toolbox is not (yet) a package installable via conda, pip, etc., you'll need to add this path to your PYTHONPATH in order import the package from within python.  While a bit tedious, this does provide the user with the ability to modify the source code and immediately see the changes. Conda provides [instructions on how to do this](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#saving-environment-variables).
