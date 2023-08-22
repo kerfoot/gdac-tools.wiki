@@ -7,7 +7,7 @@ This wiki provides detailed documentation on the toolbox contents and usage as w
 # Contents
 + [Installation](#installation)
 + [GdacClient Class]()
-+ [Cookbook]()
++ [Cookbook](https://github.com/kerfoot/gdac-tools/wiki/Cookbook)
 
 # Installation
 
