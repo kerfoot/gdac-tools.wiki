@@ -4,10 +4,8 @@ A collection of examples intended to demonstrate the use of [gdac-tools](https:/
 
 # Contents
 + [Create a GdacClient Instance](#instantiation)
-+ [Search for Recently Updated Data Sets](#recent-dataset-search)
-+ [Geographic Search](#geographic-search)
 + [Time Constrained Search](#time-constrained-search)
-+ [Search Result Formatting](#format-search-results)
++ [Geographic Search](#geographic-search)
 
 # Instantiation
 
@@ -85,12 +83,11 @@ The list of available data sets, along with all of the ERDDAP parameters, can be
 
 We are now ready to search for data sets of interest.
 
-# Recent Dataset Search
+# Time Constrained Search
 
 # Geographic Search
 
-# Time Constrained Search
 
-# Format Search Results
+
 
 
