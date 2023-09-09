@@ -33,7 +33,7 @@ And we can see the status of the client:
 
 **num_datasets** contains the number of data sets returned by a search and is currently 0 as there have been no searches performed. The **response_type** is _csv_ as this is the response format used internally by the client to parse results into a [pandas DataFrame](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html?highlight=dataframe#pandas.DataFrame).
 
-The list of available data sets, along with all of the ERDDAP parameters, can be accessed via client.erddap_datasets:
+The list of available data sets, along with all of the ERDDAP parameters, can be accessed via [client.erddap_datasets]():
 
     > client.erddap_datasets.info()
     
